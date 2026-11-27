@@ -93,4 +93,4 @@ Add a line when you use anything from outside the team: data, a library, a metho
   standard-month and complete-interior-tile subset used for #31. The original
   NASA FIRMS source requests and retrieval timestamps are retained in the release
   manifests; no credentials or raw records are copied into git.
-  https://github.com/looprotate/firecal/releases/tag/data-south-america-2026-20261114
+  https://github.com/0f31/firecal/releases/tag/data-south-america-2026-20261114

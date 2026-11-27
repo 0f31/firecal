@@ -90,6 +90,6 @@ uploading: 30.0 seconds at most.
 
 | File | Length | Saved in | Saved in | Link |
 |---|---|---|---|---|
-| `firecal-demo-animated.mp4` (1920 × 1080, H.264), **the submitted demo** | 29.9 s | `~/dev/firecal/data/video/` on Axel's laptop (ignored by git) | `~/Movies/firecal/` on the same laptop | [`firecal-demo.mp4`](https://github.com/looprotate/firecal/releases/download/space-apps-2026/firecal-demo.mp4) |
+| `firecal-demo-animated.mp4` (1920 × 1080, H.264), **the submitted demo** | 29.9 s | `~/dev/firecal/data/video/` on Axel's laptop (ignored by git) | `~/Movies/firecal/` on the same laptop | [`firecal-demo.mp4`](https://github.com/0f31/firecal/releases/download/space-apps-2026/firecal-demo.mp4) |
 | `firecal-demo-full.webm` (1600 × 900, VP9) | 51 s | `~/dev/firecal/data/video/` on Axel's laptop (ignored by git) | `~/Movies/firecal/` on the same laptop | not uploaded |
 | `firecal-demo-30s.webm` | 26 s | the same | the same | not uploaded: uploading publishes it, so a person does |

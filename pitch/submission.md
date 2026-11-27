@@ -26,7 +26,7 @@ know how much to trust a number, not only the number.
 
 ## Link to Project Demo
 
-https://github.com/looprotate/firecal/releases/download/space-apps-2026/firecal-demo.mp4
+https://github.com/0f31/firecal/releases/download/space-apps-2026/firecal-demo.mp4
 
 The animated film (29.9 s, 1920 × 1080, `video.md`), attached to the `space-apps-2026` release of the repository:
 public, no login, checked by downloading it signed out. The backup is the 26-second screen cut,
@@ -39,7 +39,7 @@ https://firecal.pages.dev/
 
 The project's site, with the film, and the app itself at https://firecal.pages.dev/app/: a static site on Cloudflare
 Pages, no login, with harmonized tiles for all of Australia, November 2000 to December 2019. The code is at
-https://github.com/looprotate/firecal (public since 2026-11-14, Apache-2.0; the README says how to run it). A
+https://github.com/0f31/firecal (public since 2026-11-14, Apache-2.0; the README says how to run it). A
 FortiGuard web filter classification for the site was requested on 2026-11-15, as the guide recommends, so judges
 behind that filter can open it.
 

@@ -7,7 +7,7 @@ of out-of-sample calibration accuracy or a validated uncertainty model.
 
 ## Input audit
 
-Release: https://github.com/looprotate/firecal/releases/tag/data-south-america-2026-20261114
+Release: https://github.com/0f31/firecal/releases/tag/data-south-america-2026-20261114
 
 Archive: `south-america-20260623-20261114-fca.tar.gz`
 
