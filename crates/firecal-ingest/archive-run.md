@@ -108,7 +108,7 @@ the public files with the commands above. The measured numbers are in `pitch/num
 The shared checkout has `data/aggregates/` and `data/handoffs/` ready locally.
 
 The remote regional handoff is stored in a draft data release:
-https://github.com/0f31/firecal/releases/tag/untagged-2791c568ae3c9de19614
+https://github.com/libaxel/firecal/releases/tag/untagged-2791c568ae3c9de19614
 
 GitHub's binary upload endpoint rejected the integration with HTTP 401, so the
 exact regional gzip archive is encoded in that draft's notes, retrieved via
